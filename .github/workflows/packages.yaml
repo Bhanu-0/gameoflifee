@@ -54,7 +54,9 @@ jobs:
     
       - name: build image
         run: | 
-          docker build -t app . 
+          docker build -t app .
           docker images
-          docker tag app:latest nov30:latest 
-          docker push nov30:latest 
+
+          docker tag app:latest bhanuyaganti/nov30:latest
+
+          docker push bhanuyaganti/nov30:latest
